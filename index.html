@@ -134,6 +134,21 @@ section{padding:84px 0 0}
 .schema{display:flex;flex-wrap:wrap;gap:8px}
 .schema span{font-family:var(--mono);font-size:12.5px;border:1px solid var(--line);border-radius:5px;padding:6px 10px;background:var(--soft)}
 
+
+/* Caso 01 · galería */
+.feats{list-style:none;margin:8px 0 22px;padding:0;display:grid;gap:14px}
+.feats li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start}
+.feats span{font-family:var(--mono);font-size:12px;color:var(--signal);padding-top:4px}
+.feats div{color:var(--muted)}
+.feats b{display:block;color:var(--ink);font-weight:600;margin-bottom:2px}
+.shot img{display:block;width:100%;height:auto}
+.galgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.galgrid figure{margin:0}
+.galgrid .shot img{aspect-ratio:3/2;object-fit:cover;object-position:center top}
+.galeria figure{margin:0}
+.galeria .vis figure.mt{margin:22px 0 0}
+.galeria .eco .route{margin-top:2px}
+@media (max-width:920px){.galgrid{grid-template-columns:1fr}}
 /* La tienda por dentro (caso 01) · oculto por ahora */
 [hidden]{display:none!important}
 .inside{margin:0 0 56px;background:var(--ink);color:#fff;border-radius:14px;padding:40px 36px 32px}
@@ -270,7 +285,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         </div>
         <div class="who">
           <img src="juan-pablo.jpg" alt="Juan Pablo Osorio" width="48" height="48">
-          <span><strong>Juan Pablo Osorio</strong><br>Especialista en <span class="nw">e-commerce</span>, desarrollo web y automatización con IA</span>
+          <span><strong>Juan Pablo Osorio</strong><br>Director de <span class="nw">e-commerce</span> y marketing digital</span>
         </div>
       </div>
       <figure style="margin:0">
@@ -333,131 +348,70 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <span class="mono">Construidos y operados en mi propia marca</span>
       </div>
 
-      <article class="caso">
+      <article class="caso galeria">
         <div class="txt">
           <span class="tag"><i aria-hidden="true"></i>Caso 01 · Producto y web</span>
-          <h3>Una galería de arte digital: cada pieza se elige con criterio y se ve en la pared antes de comprarla</h3>
-          <p class="ctx">CuadrosDecorativos.co no compite como una tienda más de cuadros: es una galería digital con curaduría. Unos 320 productos en cinco mundos y una sola pregunta que guía todo el sitio: <i>¿qué debería decir tu pared?</i></p>
+          <h3>Una galería de arte digital, no una tienda de cuadros</h3>
+          <p class="ctx">Diseñé y construí CuadrosDecorativos.co para resolver la duda que frena cualquier compra de decoración: <i>¿cómo se va a ver en mi pared?</i> Unos 320 productos en cinco mundos, con curaduría y herramientas para decidir antes de pagar.</p>
           <dl class="ficha">
             <dt>Rol</dt><dd>Dirección de producto, diseño y construcción</dd>
-            <dt>Hecho con</dt><dd>Código a medida (Liquid, HTML, CSS, JavaScript, WebGL) e IA sobre Shopify</dd>
+            <dt>Hecho con</dt><dd>Código a medida sobre Shopify (Liquid, HTML, CSS, JavaScript, WebGL) e IA</dd>
+            <dt>En vivo</dt><dd><a href="https://cuadrosdecorativos.co" target="_blank" rel="noopener">cuadrosdecorativos.co</a></dd>
           </dl>
-          <ul class="dec">
-            <li><b>Curaduría como filtro.</b> Lo que no se sostiene en la mano no llega al catálogo: cada obra pasa el filtro antes de publicarse.</li>
-            <li><b>Visualizador de marco en cada ficha.</b> Siete acabados (sin marco, negro mate, blanco, madera natural, flotante, dorado y plateado) se dibujan sobre la obra mientras eliges, con siete medidas y el precio final recalculado al instante.</li>
-            <li><b>Arma tu pared.</b> Un diseñador de sets de 2 a 5 cuadros: un mismo arte repartido o varias obras, tamaño y marco por pieza, dibujado a escala real sobre una pared medida, en sala, dormitorio u oficina, con el total en vivo y ocho composiciones listas. El set llega con su plano de montaje.</li>
-            <li><b>Entrada por intención.</b> El visitante dice si quiere vestir una pared, dar un regalo o crear una pieza propia, y un recomendador por emoción le propone tres obras a partir de una palabra.</li>
-            <li><b>Tu pared antes de comprar.</b> El cliente envía una foto por WhatsApp y recibe la obra a escala sobre su propia pared.</li>
-            <li>Una plantilla de mundo por variables y una ruta de escape en tres niveles que lleva a quien no encuentra su obra hasta el pedido personalizado.</li>
-          </ul>
-          <p class="res">El sitio vende criterio y certeza: el comprador ve la pieza, el marco y el set en su espacio antes de pagar, y cierra en el checkout o por WhatsApp.</p>
+          <ol class="feats">
+            <li><span>01</span><div><b>Curaduría como filtro</b>Lo que no se sostiene en la mano no llega al catálogo.</div></li>
+            <li><span>02</span><div><b>Visualizador de marco</b>Siete acabados que se dibujan sobre la obra mientras eliges, con el precio final al instante.</div></li>
+            <li><span>03</span><div><b>Arma tu pared</b>Sets de 2 a 5 cuadros dibujados a escala real sobre una pared medida, con plano de montaje.</div></li>
+            <li><span>04</span><div><b>Entrada por intención</b>Pared, regalo o idea propia, y tres obras según cómo quieres que se sienta tu casa.</div></li>
+          </ol>
+          <p class="res">El comprador ve la obra, el marco y el set en su espacio antes de pagar, y cierra en el checkout o por WhatsApp.</p>
           <p class="ia"><b>La IA y yo:</b> la IA escribió buena parte del código; la arquitectura, el sistema de diseño y cada decisión de recorrido son míos.</p>
         </div>
         <div class="vis">
-          <div class="board">
-            <span class="mono">La ruta de escape · nadie se va sin opción</span>
-            <div class="route">
-              <div class="step"><b>Mundo</b><span>Anime, pop, decoración, religioso</span></div>
-              <span class="arrow" aria-hidden="true">→</span>
-              <div class="step"><b>Submundo</b><span>La serie, el estilo o el tema</span></div>
-              <span class="arrow" aria-hidden="true">→</span>
-              <div class="step"><b>Producto</b><span>La obra en sus medidas y marcos</span></div>
-              <span class="arrow" aria-hidden="true">→</span>
-              <div class="step hot"><b>Personalízalo</b><span>Si no está, se pide a la medida</span></div>
-            </div>
+          <figure>
+          <div class="shot">
+            <div class="bar"><span class="mono">cuadrosdecorativos.co</span><span class="mono">portada</span></div>
+            <img src="tienda-portada.jpg" alt="Portada de CuadrosDecorativos.co: titular «¿Qué debería decir tu pared?», la pieza del mes y tres entradas según lo que busca el visitante" width="1366" height="470" loading="lazy">
           </div>
-          <div class="board">
-            <span class="mono">Sistema de diseño de la tienda</span>
-            <div class="tokens">
-              <div class="tok"><i style="background:#FAF9F6"></i><small>Lienzo #FAF9F6</small></div>
-              <div class="tok"><i style="background:#1A1A1A"></i><small>Tinta #1A1A1A</small></div>
-              <div class="tok"><i style="background:#7B5CFF"></i><small>Violeta #7B5CFF</small></div>
-              <div class="tok"><i style="background:linear-gradient(90deg,#2FA4FF,#7B5CFF,#D94BFF)"></i><small>Degradado de marca</small></div>
-            </div>
-            <p class="mono" style="margin:14px 0 0">Fraunces para títulos · Spectral itálica para acentos · JetBrains Mono para fichas.</p>
+          <figcaption class="cap"><b>La portada abre con una pregunta, no con un catálogo.</b> Fondo generativo en WebGL, la pieza del mes y tres entradas según lo que busca el visitante.</figcaption>
+        </figure>
+          <figure class="mt">
+          <div class="shot">
+            <div class="bar"><span class="mono">Arma tu pared</span><span class="mono">sets a escala</span></div>
+            <img src="tienda-pared.jpg" alt="Arma tu pared: tres cuadros de distintos tamaños montados a escala sobre la pared de una sala, con sus medidas" width="443" height="390" loading="lazy">
           </div>
-          <div class="board">
-            <span class="mono">El ecosistema que cierra la venta</span>
-            <div class="route">
-              <div class="step"><b>Atracción</b><span>Pinterest, Instagram, Facebook y pauta en Meta</span></div>
-              <span class="arrow" aria-hidden="true">→</span>
-              <div class="step"><b>Galería</b><span>Curaduría, marco y pared a escala en Shopify</span></div>
-              <span class="arrow" aria-hidden="true">→</span>
-              <div class="step hot"><b>Cierre</b><span>Checkout con Bold o WhatsApp con la pared del cliente</span></div>
-              <span class="arrow" aria-hidden="true">→</span>
-              <div class="step"><b>Operación</b><span>CRM en n8n y Supabase, agentes de IA que producen y auditan</span></div>
-            </div>
+          <figcaption class="cap"><b>Arma tu pared.</b> Cantidad, obras, tamaño y marco por pieza, a escala real en sala, dormitorio u oficina, con el total en vivo y ocho composiciones listas.</figcaption>
+        </figure>
+        </div>
+        <div class="span galgrid">
+          <figure>
+          <div class="shot">
+            <div class="bar"><span class="mono">Ficha de la obra</span><span class="mono">visualizador de marco</span></div>
+            <img src="tienda-marco.jpg" alt="Ficha de producto con el marco de madera natural dibujado sobre la obra, selector de siete tamaños y siete acabados, y el precio final" width="572" height="448" loading="lazy">
           </div>
-          <div class="board">
-            <span class="mono">Recórrela en vivo</span>
-            <p style="margin:0"><a href="https://cuadrosdecorativos.co" target="_blank" rel="noopener">La portada</a> · <a href="https://cuadrosdecorativos.co/pages/arma-tu-pared" target="_blank" rel="noopener">Arma tu pared</a> · <a href="https://cuadrosdecorativos.co/collections/all" target="_blank" rel="noopener">Una ficha con el visualizador de marco</a>. Este portafolio también está escrito en código, sin plantillas ni constructores de páginas.</p>
+          <figcaption class="cap"><b>Visualizador de marco.</b> Sin marco, negro mate, blanco, madera natural, flotante, dorado o plateado: el marco se dibuja sobre la obra y el precio se recalcula.</figcaption>
+        </figure>
+          <figure>
+          <div class="shot">
+            <div class="bar"><span class="mono">Portada</span><span class="mono">recomendador por emoción</span></div>
+            <img src="tienda-emocion.jpg" alt="Recomendador por emoción: botones Sereno, Vibrante, Cálido y Con carácter, con tres obras seleccionadas para Sereno" width="706" height="432" loading="lazy">
+          </div>
+          <figcaption class="cap"><b>Por emoción, no por categoría.</b> El visitante elige una palabra y recibe tres obras que ya hablan ese idioma.</figcaption>
+        </figure>
+        </div>
+        <div class="span board eco">
+          <span class="mono">El ecosistema que cierra la venta</span>
+          <div class="route">
+            <div class="step"><b>Atracción</b><span>Pinterest, Instagram, Facebook y pauta en Meta</span></div>
+            <span class="arrow" aria-hidden="true">→</span>
+            <div class="step"><b>Galería</b><span>Curaduría, marco y pared a escala en Shopify</span></div>
+            <span class="arrow" aria-hidden="true">→</span>
+            <div class="step hot"><b>Cierre</b><span>Checkout con Bold o WhatsApp con la pared del cliente</span></div>
+            <span class="arrow" aria-hidden="true">→</span>
+            <div class="step"><b>Operación</b><span>CRM en n8n y Supabase y agentes de IA que producen y auditan</span></div>
           </div>
         </div>
       </article>
-      <div class="inside" id="tienda" aria-labelledby="tienda-titulo">
-        <span class="tag"><i aria-hidden="true"></i>Caso 01 · por dentro</span>
-        <h3 id="tienda-titulo">El código detrás de la tienda</h3>
-        <p class="intro">La portada abre sobre un fondo generativo en WebGL que se aclara a medida que el visitante baja al catálogo. Este es ese fondo, con el mismo shader de la tienda, corriendo aquí. Mueve el velo para ver la transición.</p>
-        <div class="inside-grid">
-          <div class="win">
-            <div class="wbar"><i></i><i></i><i></i><span>cuadrosdecorativos.co · fondo de la portada</span></div>
-            <div class="stage">
-              <canvas aria-label="Fondo generativo de la tienda: una malla de color que se mueve entre índigo, azul, morado, fucsia y lavanda" role="img"></canvas>
-              <div class="veil"></div>
-              <div class="cards" aria-hidden="true"><b></b><b></b><b></b><b></b></div>
-              <div class="grain" aria-hidden="true"></div>
-              <span class="state" aria-hidden="true">velo 0 %</span>
-            </div>
-            <div class="ctrl">
-              <label for="velo">Velo</label>
-              <input id="velo" type="range" min="0" max="90" step="1" value="0">
-              <output id="velo-out" for="velo">0 % · portada</output>
-            </div>
-          </div>
-          <div class="win code">
-            <div class="wbar"><i></i><i></i><i></i><span>fondo.frag · GLSL</span></div>
-<pre><code><span class="c">// Seis paradas de color, bloqueadas a la marca</span>
-<span class="k">vec3</span> ramp(<span class="k">float</span> t){
-  <span class="k">vec3</span> c0 = vec3( 12., 10., 26.)/255.; <span class="c">// <i class="sw" style="background:#0C0A1A;border:1px solid #3A404B"></i>índigo</span>
-  <span class="k">vec3</span> c1 = vec3( 22., 34., 86.)/255.;
-  <span class="k">vec3</span> c2 = vec3( 47.,164.,255.)/255.; <span class="c">// <i class="sw" style="background:#2FA4FF"></i>azul</span>
-  <span class="k">vec3</span> c3 = vec3(123., 92.,255.)/255.; <span class="c">// <i class="sw" style="background:#7B5CFF"></i>morado</span>
-  <span class="k">vec3</span> c4 = vec3(217., 75.,255.)/255.; <span class="c">// <i class="sw" style="background:#D94BFF"></i>fucsia</span>
-  <span class="k">vec3</span> c5 = vec3(236.,212.,255.)/255.; <span class="c">// <i class="sw" style="background:#ECD4FF"></i>lavanda</span>
-  <span class="k">vec3</span> c = mix(c0, c1, smoothstep(0., .30, t));
-  c = mix(c, c2, smoothstep(.30, .47, t));
-  c = mix(c, c3, smoothstep(.47, .65, t));
-  c = mix(c, c4, smoothstep(.65, .83, t));
-  <span class="k">return</span> mix(c, c5, smoothstep(.83, 1., t));
-}
-
-<span class="c">// El ruido deforma al ruido: así respira la malla</span>
-<span class="k">vec2</span> q = vec2(fbm(p + vec2(t*.15, 0.)),
-              fbm(p + vec2(5.2, 1.3) - vec2(0., t*.12)));
-<span class="k">vec2</span> r = vec2(fbm(p + 4.*q + vec2(1.7, 9.2) + vec2(t*.1, 0.)),
-              fbm(p + 4.*q + vec2(8.3, 2.8) - vec2(0., t*.08)));
-<span class="k">float</span> f = fbm(p + 4.*r);</code></pre>
-            <ul>
-              <li>La paleta no puede derivar: el verde, el turquesa y el cian quedan fuera por construcción.</li>
-              <li>El fondo es fijo en toda la página y el velo sube de 0 a 90 % al salir de la portada, para que el catálogo se lea blanco iluminado y no blanco plano.</li>
-              <li>Si el teléfono pide reducir el movimiento, el velo queda fijo y no hay animación.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="funnel">
-          <span class="lab">El embudo de la portada · siete etapas y catorce principios de comportamiento del comprador</span>
-          <ol>
-            <li><span>01</span>Entrada</li>
-            <li><span>02</span>Tu mundo</li>
-            <li><span>03</span>Filtro</li>
-            <li><span>04</span>Ficha · deseo</li>
-            <li><span>05</span>Ficha · justificación</li>
-            <li class="hot"><span>06</span>Personalización</li>
-            <li><span>07</span>Cierre memorable</li>
-          </ol>
-        </div>
-        <p class="foot">La tienda está en línea: <a href="https://cuadrosdecorativos.co" target="_blank" rel="noopener">cuadrosdecorativos.co</a>.</p>
-      </div>
 
       <article class="caso rev">
         <div class="txt">
