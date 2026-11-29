@@ -335,21 +335,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
       <article class="caso">
         <div class="txt">
-          <span class="tag"><i aria-hidden="true"></i>Caso 01 · Web</span>
-          <h3>Una tienda que no deja ir al que no encuentra su producto</h3>
-          <p class="ctx">Unos 320 productos en cinco mundos que no se parecen entre sí: anime, pop, decoración, religioso y personalizados. Cada mundo necesitaba su propia cara sin multiplicar el trabajo por cinco.</p>
+          <span class="tag"><i aria-hidden="true"></i>Caso 01 · Producto y web</span>
+          <h3>Una galería de arte digital: cada pieza se elige con criterio y se ve en la pared antes de comprarla</h3>
+          <p class="ctx">CuadrosDecorativos.co no compite como una tienda más de cuadros: es una galería digital con curaduría. Unos 320 productos en cinco mundos y una sola pregunta que guía todo el sitio: <i>¿qué debería decir tu pared?</i></p>
           <dl class="ficha">
-            <dt>Rol</dt><dd>Dirección, diseño y construcción</dd>
-            <dt>Hecho con</dt><dd>Código (HTML, CSS, JavaScript, WebGL) e IA sobre Shopify</dd>
+            <dt>Rol</dt><dd>Dirección de producto, diseño y construcción</dd>
+            <dt>Hecho con</dt><dd>Código a medida (Liquid, HTML, CSS, JavaScript, WebGL) e IA sobre Shopify</dd>
           </dl>
           <ul class="dec">
-            <li>Una sola plantilla de mundo por variables, construida una vez y vestida para los cinco.</li>
-            <li>Una ruta de escape en tres niveles que lleva al visitante que no encuentra su producto hasta el pedido personalizado.</li>
-            <li>Fondo generativo en WebGL con un velo que se aclara al bajar, para que la marca se sienta sin tapar el catálogo.</li>
-            <li>Descripciones de colección escritas para leerse en el celular.</li>
-            <li>Las herramientas de los casos 03 y 04 también son aplicaciones web que construí, con buscador, base de datos y botones que ejecutan tareas.</li>
+            <li><b>Curaduría como filtro.</b> Lo que no se sostiene en la mano no llega al catálogo: cada obra pasa el filtro antes de publicarse.</li>
+            <li><b>Visualizador de marco en cada ficha.</b> Siete acabados (sin marco, negro mate, blanco, madera natural, flotante, dorado y plateado) se dibujan sobre la obra mientras eliges, con siete medidas y el precio final recalculado al instante.</li>
+            <li><b>Arma tu pared.</b> Un diseñador de sets de 2 a 5 cuadros: un mismo arte repartido o varias obras, tamaño y marco por pieza, dibujado a escala real sobre una pared medida, en sala, dormitorio u oficina, con el total en vivo y ocho composiciones listas. El set llega con su plano de montaje.</li>
+            <li><b>Entrada por intención.</b> El visitante dice si quiere vestir una pared, dar un regalo o crear una pieza propia, y un recomendador por emoción le propone tres obras a partir de una palabra.</li>
+            <li><b>Tu pared antes de comprar.</b> El cliente envía una foto por WhatsApp y recibe la obra a escala sobre su propia pared.</li>
+            <li>Una plantilla de mundo por variables y una ruta de escape en tres niveles que lleva a quien no encuentra su obra hasta el pedido personalizado.</li>
           </ul>
-          <p class="res">La tienda trabaja como un catálogo que lleva a WhatsApp, que es donde cierra el comprador colombiano.</p>
+          <p class="res">El sitio vende criterio y certeza: el comprador ve la pieza, el marco y el set en su espacio antes de pagar, y cierra en el checkout o por WhatsApp.</p>
           <p class="ia"><b>La IA y yo:</b> la IA escribió buena parte del código; la arquitectura, el sistema de diseño y cada decisión de recorrido son míos.</p>
         </div>
         <div class="vis">
@@ -376,14 +377,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
             <p class="mono" style="margin:14px 0 0">Fraunces para títulos · Spectral itálica para acentos · JetBrains Mono para fichas.</p>
           </div>
           <div class="board">
-            <span class="mono">Prueba que puedes revisar hoy</span>
-            <p style="margin:0">Este sitio también lo escribí en código: sin plantillas ni constructores de páginas, pensado primero para el celular y con imágenes livianas para que cargue rápido.</p>
+            <span class="mono">El ecosistema que cierra la venta</span>
+            <div class="route">
+              <div class="step"><b>Atracción</b><span>Pinterest, Instagram, Facebook y pauta en Meta</span></div>
+              <span class="arrow" aria-hidden="true">→</span>
+              <div class="step"><b>Galería</b><span>Curaduría, marco y pared a escala en Shopify</span></div>
+              <span class="arrow" aria-hidden="true">→</span>
+              <div class="step hot"><b>Cierre</b><span>Checkout con Bold o WhatsApp con la pared del cliente</span></div>
+              <span class="arrow" aria-hidden="true">→</span>
+              <div class="step"><b>Operación</b><span>CRM en n8n y Supabase, agentes de IA que producen y auditan</span></div>
+            </div>
+          </div>
+          <div class="board">
+            <span class="mono">Recórrela en vivo</span>
+            <p style="margin:0"><a href="https://cuadrosdecorativos.co" target="_blank" rel="noopener">La portada</a> · <a href="https://cuadrosdecorativos.co/pages/arma-tu-pared" target="_blank" rel="noopener">Arma tu pared</a> · <a href="https://cuadrosdecorativos.co/collections/all" target="_blank" rel="noopener">Una ficha con el visualizador de marco</a>. Este portafolio también está escrito en código, sin plantillas ni constructores de páginas.</p>
           </div>
         </div>
       </article>
-
-      <!-- La tienda por dentro. OCULTO hasta que se desbloquee la cuenta de Shopify (pedido el 22 nov 2026). Para mostrarlo: quitar el atributo hidden. Al activarlo, sumar las capturas de la portada, un mundo y una ficha en una fila .pingrid de 3 columnas antes de .foot, y quitar la frase de la entrevista. -->
-      <div class="inside" id="tienda" aria-labelledby="tienda-titulo" hidden>
+      <div class="inside" id="tienda" aria-labelledby="tienda-titulo">
         <span class="tag"><i aria-hidden="true"></i>Caso 01 · por dentro</span>
         <h3 id="tienda-titulo">El código detrás de la tienda</h3>
         <p class="intro">La portada abre sobre un fondo generativo en WebGL que se aclara a medida que el visitante baja al catálogo. Este es ese fondo, con el mismo shader de la tienda, corriendo aquí. Mueve el velo para ver la transición.</p>
@@ -445,7 +456,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
             <li><span>07</span>Cierre memorable</li>
           </ol>
         </div>
-        <p class="foot">La portada y los cinco mundos completos se recorren en vivo en la entrevista.</p>
+        <p class="foot">La tienda está en línea: <a href="https://cuadrosdecorativos.co" target="_blank" rel="noopener">cuadrosdecorativos.co</a>.</p>
       </div>
 
       <article class="caso rev">
